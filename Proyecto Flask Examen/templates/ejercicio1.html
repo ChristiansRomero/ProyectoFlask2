@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ES">
+<head>
+    <meta charset="UTF-8">
+    <title>Carrito de compra</title>
+    <link rel="stylesheet" href="/static/estilos.css">
+</head>
+<body>
+<div class="form">
+    <h1>Calculo de compra</h1>
+    <form method="POST">
+        <label for="nombre">Ingresa tu nombre</label>
+        <br>
+        <input type="text" id="nombre" name="nombre">
+        <br>
+        <label for="edad">Ingresa tu edad</label>
+        <br>
+        <input type="number" id="edad" name="edad">
+        <br>
+        <label for="numero">Ingresa la cantidad de tarros de pintura a comprar</label>
+        <br>
+        <input type="number" id="numero" name="numero">
+        <br>
+        <input type="submit" value="Calcular">
+        <p>{{ string }} {{nombre}}</p>
+        <p>{{ string2 }} {{total_sd}}</p>
+        <p>{{ string3 }} {{total_descuento}}</p>
+        <p>{{ string4 }} {{total_pagar}}</p>
+    </form>
+</div>
+</body>
+</html>

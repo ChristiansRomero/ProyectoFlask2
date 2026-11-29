@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ES">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de sesión</title>
+    <link rel="stylesheet" href="/static/estilos.css">
+</head>
+<body>
+<div class="form">
+    <h1>Inicio de Sesión</h1>
+    <form method="POST">
+        <label for="usuario">Ingresa tu nombre</label>
+        <br>
+        <input type="text" id="usuario" name="usuario">
+        <br>
+        <label for="contraseña">Ingresa tu contraseña</label>
+        <br>
+        <input type="password" id="contraseña" name="contraseña" required>
+        <br>
+        <input type="submit" value="Verificar">
+        <p> {{string}} {{usuario}} </p>
+    </form>
+</div>
+</body>
+</html>
