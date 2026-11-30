@@ -78,10 +78,10 @@ def login():
 
         # 3.9 ESTRUCTURA CONDICIONAL IF
         if usuario == user1 and contrasena == c_user1:
-            string = 'Bienvenido Administrador'
+            string = 'Bienvenido administrador'
             return render_template('ejercicio2.html', usuario=user1, string=string)
         if usuario == user2 and contrasena == c_user2:
-            string = 'Bienvenido Usuario'
+            string = 'Bienvenido usuario'
             return render_template('ejercicio2.html', usuario=user2, string=string)
         else:
             string = 'Usuario o contraseña incorrectos'
